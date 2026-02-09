@@ -1,0 +1,53 @@
+ College of Computing & Informatics
+ Department of Computer Science
+1501215: Data Structures
+Spring 2025-2026
+Homework# 1
+Post Date: 26/01/2026 Due Date: 12/02/2026
+Important Remarks:
+• Each student shall submit his/her solution via BB.
+• Do NOT email your solution to the instructors.
+• Copied homework will be assigned to a zero mark.
+• Comment your solution codes to improve the readability and flow of the code. Keep you code
+neat for ease of grading.
+• Due date extension will NOT be granted.
+Course Learning Outcomes Covered: A
+Objectives:
+▪ Write member and non-member functions for array-based lists.
+▪ Write member functions for linked lists.
+Question 1 [4 marks]:
+● You are given the implementation of arrayListType class as a header file arrayListType.h that we
+discussed during the lecture. Using arrayListType.h, add the below functions, without using any
+pre-defined functions.
+● Use templates to supports multiple data types.
+● The driver code main.cpp is provided and must NOT be altered.
+Deliverables: Once you complete the homework, you are required to submit arrayListType.h file as well as
+main.cpp.
+Q1. Write a member function isPalindrome() that checks whether the list is a palindrome.
+For example, if the list contains {1, 2, 3, 2, 1}, and you execute the function isPalindrome(), it should return
+true, but if the list contains {1, 2, 3, 4, 5}, isPalindrome() should return false.
+Q2. Write a non-member function areListsEqual(const arrayListType<T>& A, const arrayListType<T>& B)
+that returns true if the two lists A and B are equal and returns false otherwise. The two lists are equal if they
+contains the same element values in the same order,
+For example, if A contains {1, 2, 3, 2} and B contains {1, 2, 3, 2}, the two lists are equal, But, if A contains {1,
+2, 3, 2} and B contains {1, 2, 2, 5}, the two lists are not equal.
+Sample input/output for Question 1:
+Question 2 [6 marks]:
+● You are given the implementation of the linkedListType class, which contain two header files
+linkedListType.h and UnorderedLinkedList.h that we discussed during the lectures. Add the below
+functions, without using any pre-defined functions.
+● Use templates to supports multiple data types.
+● The driver code main.cpp is provided and must NOT be altered.
+Deliverables: Once you complete the homework, you are required to submit linkedListType.h and
+UnorderedLinkedList.h files as well as main.cpp.
+Q1. Write a member function of the UnorderedLinkList, called printMiddleElement(), that traverses the list to
+the middle element and returns the value of the middle element. If the list contains {1, 8, 3, 2, 9}, the function
+returns the value 3. If the list contains {1, 8, 3, 2}, the function returns the value 8. In the implementation,
+assume the list is not empty.
+Q2. Write a member function of the UnorderedLinkList, called removeDuplicates(), that removes the nodes
+that contain duplicate values from the list,
+For example, if the list contains {1, 2, 5, 3, 2, 3} the function removes the duplicate values. The resulting list
+will contain {1, 2, 5, 3}.
+Q3. Write a member function of the UnorderedLinkList, called reverseList(), that reverses the nodes of the list.
+For example, if the list contains {1, 8, 3, 2}, the reversed list will contian {2, 3, 8, 1},.
+Sample input/output for Question 2:
