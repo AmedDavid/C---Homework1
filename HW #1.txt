@@ -52,7 +52,3 @@ Q3. Write a member function of the UnorderedLinkList, called reverseList(), that
 For example, if the list contains {1, 8, 3, 2}, the reversed list will contian {2, 3, 8, 1},.
 Sample input/output for Question 2:
 
-
-
-
-
